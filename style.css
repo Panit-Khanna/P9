@@ -1,0 +1,62 @@
+p {
+    color: coral;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-shadow: 5px 5px 5px; 
+}
+
+#red {
+    color: darkgreen;
+    background-image: linear-gradient(red, black);
+}
+
+#GREEN {
+    color: darkolivegreen;
+    background-image: linear-gradient(black, red);
+
+}
+
+#pp {
+    color: darkseagreen;
+    background-image: linear-gradient(red, black);
+}
+
+@keyframes questions {
+    25% {
+        background-color: crimson;
+    }
+
+    50% {
+        background-color: orange;
+    }
+
+    75% {
+        background-color: yellow;
+    }
+
+    95% {
+        background-color: aliceblue;
+    }
+
+    100% {
+        background-color: darkgoldenrod;
+    }
+
+    0% {
+        background-color: darkgoldenrod;
+    }
+    
+}
+
+form {
+    width: auto;
+    height: auto;
+    background-color: darkgoldenrod;
+    animation-name: questions;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+}
+div{background-color: aqua;
+transform:rotateZ(90deg)
+}
+
+/*A decent amount to see here/*
